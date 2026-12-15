@@ -71,3 +71,14 @@ form > label { margin-bottom: -9px; }
   .top { gap: 8px; }
   .languages button { padding-inline: .4rem; }
 }
+
+/* promotional video + flyer */
+.promo { margin-block: 56px; }
+.promo h2 { font-size: clamp(1.8rem, 3.4vw, 2.8rem); margin-bottom: .75rem; }
+.promo > p { color: var(--muted); margin: 0 0 1.75rem; }
+.promo-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: start; }
+.promo-video video { width: 100%; aspect-ratio: 9/16; max-height: 620px; object-fit: contain; background: var(--ink); border-radius: 20px; display: block; }
+.promo-video span, .promo-flyer span { display: block; margin-top: .6rem; font-weight: 700; color: var(--muted); font-size: .9rem; }
+.promo-flyer img { width: 100%; border-radius: 20px; border: 1px solid var(--line); display: block; }
+.promo-flyer { text-decoration: none; color: inherit; }
+@media (max-width: 800px) { .promo-grid { grid-template-columns: 1fr; } }
