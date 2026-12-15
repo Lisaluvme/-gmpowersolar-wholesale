@@ -47,7 +47,7 @@
         <address>58, Jalan SBC 5, Taman Sri Batu Caves<br>68100 Batu Caves, Selangor</address>
       </div>
       <form id="quote-form" aria-describedby="quote-note">
-        <label for="company" data-bm="Nama syarikat">Company name</label>
+        <label for="contact" data-bm="Nama orang untuk dihubungi">Contact person name</label><input id="contact" name="contact" autocomplete="name" maxlength="100" required><label for="mobile" data-bm="Nombor telefon">Mobile number</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="01x-xxx xxxx" required><label for="company" data-bm="Nama syarikat">Company name</label>
         <input id="company" name="company" autocomplete="organization" maxlength="100" required>
         <div class="fields">
           <div>
@@ -66,6 +66,7 @@
           <label for="postcode" data-bm="Poskod penghantaran">Delivery postcode</label>
           <input id="postcode" name="postcode" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" disabled>
         </div>
+        <label for="address" data-bm="Alamat penghantaran">Delivery address</label><input id="address" name="address" autocomplete="street-address" maxlength="200">
         <button type="submit" class="action quote-submit" data-bm="Teruskan ke WhatsApp" hidden>Continue to WhatsApp</button>
         <a class="action direct" id="direct-chat" href="https://wa.me/60162698278?text=Hi%20GM%20Power%20Solar%2C%20I%27d%20like%20a%20wholesale%20quote%20for%20LONGi%20Hi-MO%20X10%20650W%20panels." data-bm="Chat terus di WhatsApp">Chat directly on WhatsApp</a>
         <p id="quote-note" data-bm="Semak mesej anda di WhatsApp sebelum hantar.">Review your message in WhatsApp before sending.</p>

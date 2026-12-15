@@ -59,6 +59,12 @@ form.addEventListener("submit", (event) => {
   const company = String(fields.get("company")).trim().replace(/\s+/g, " ");
   const pallets = fields.get("pallets");
   const delivery = fields.get("fulfilment") === "delivery";
+  const contact = String(fields.get("contact") || "").trim();
+  const mobile = String(fields.get("mobile") || "").trim();
+  const address = String(fields.get("address") || "").trim();
+  if (!contact) { companyField.setCustomValidity(language === "ms" ? "Masukkan nama orang untuk dihubungi." : "Enter the contact person name."); companyField.reportValidity(); return; }
+  if (!/^[+0-9][0-9\s-]{6,19}$/.test(mobile)) { companyField.setCustomValidity(language === "ms" ? "Masukkan nombor telefon yang sah." : "Enter a valid mobile number."); companyField.reportValidity(); return; }
+  if (delivery && !address) { companyField.setCustomValidity(language === "ms" ? "Masukkan alamat penghantaran." : "Enter the delivery address."); companyField.reportValidity(); return; }
 
   if (!company) {
     companyField.setCustomValidity(language === "ms" ? "Masukkan nama syarikat." : "Enter your company name.");
@@ -67,10 +73,10 @@ form.addEventListener("submit", (event) => {
   }
 
   const orderDetails = language === "ms"
-    ? ["Syarikat: " + company, "Bilangan palet: " + pallets,
-       delivery ? "Poskod penghantaran: " + fields.get("postcode") : "Ambil di Batu Caves"]
-    : ["Company: " + company, "Pallets: " + pallets,
-       delivery ? "Delivery postcode: " + fields.get("postcode") : "Batu Caves pickup"];
+    ? ["Syarikat: " + company, "Orang untuk dihubungi: " + contact, "Telefon: " + mobile, "Bilangan palet: " + pallets,
+       delivery ? "Alamat: " + address + " (Poskod: " + fields.get("postcode") + ")" : "Ambil di Batu Caves"]
+    : ["Company: " + company, "Contact person: " + contact, "Mobile: " + mobile, "Pallets: " + pallets,
+       delivery ? "Delivery address: " + address + " (Postcode: " + fields.get("postcode") + ")" : "Batu Caves pickup"];
 
   window.location.assign(whatsappUrl([quoteGreeting(), "", ...orderDetails].join("\n")));
 });
@@ -78,4 +84,5 @@ form.addEventListener("submit", (event) => {
 setLanguage(language);
 updateDelivery();
 form.classList.add("enhanced");
+form.addEventListener("input", () => companyField.setCustomValidity(""));
 form.querySelector(".quote-submit").hidden = false;
