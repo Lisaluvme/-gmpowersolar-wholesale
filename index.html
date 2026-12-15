@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GM Power Solar Wholesale | Batu Caves</title>
+  <meta name="description" content="Request pallet pricing for LONGi Hi-MO X10 650W solar panels from GM Power Solar in Batu Caves. For wholesalers, dealers and installers.">
+  <meta property="og:title" content="GM Power Solar Wholesale | Batu Caves">
+  <meta property="og:description" content="LONGi Hi-MO X10 650W solar panels by the pallet. Request a trade quote on WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#092c35">
+  <link rel="stylesheet" href="style.css">
+  <script src="quote.js" defer></script>
+</head>
+<body>
+  <header class="wrap top">
+    <div class="identity">
+      <img src="logo.png" width="103" height="43" alt="GM Power Station">
+      <span>GM Power Solar<span class="division" data-bm="Jualan Borong">Wholesale</span></span>
+    </div>
+    <div class="languages" role="group" aria-label="Language / Bahasa">
+      <button type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
+      <button type="button" lang="ms" data-language="ms" aria-pressed="false">BM</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow" data-bm="Bekalan solar borong · Batu Caves">Solar wholesale · Batu Caves</p>
+        <h1 id="headline" data-bm="Panel solar borong untuk projek anda">Bulk solar panels for your next project</h1>
+        <p class="intro" data-bm="Untuk pemborong, pengedar dan pemasang solar yang membeli mengikut palet.">For wholesalers, dealers and installers buying by the pallet.</p>
+        <a class="action" href="#quote" data-bm="Minta sebut harga borong">Request a wholesale quote</a>
+      </div>
+      <div class="hero-visual">
+        <img src="rooftop.webp" width="1200" height="800" alt="" fetchpriority="high">
+        <div class="product">
+          <strong>LONGi Hi-MO X10 650W</strong>
+          <span data-bm="36 panel setiap palet">36 panels per pallet</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" id="quote" aria-labelledby="quote-heading">
+      <div class="quote-copy">
+        <h2 id="quote-heading" data-bm="Semak stok dan harga palet">Check stock and pallet pricing</h2>
+        <p data-bm="Beritahu kami bilangan palet yang anda perlukan. Kami akan semak stok, harga borong serta pilihan ambil sendiri atau penghantaran.">Tell us how many pallets you need. We’ll confirm availability, trade pricing, and pickup or delivery options.</p>
+        <address>58, Jalan SBC 5, Taman Sri Batu Caves<br>68100 Batu Caves, Selangor</address>
+      </div>
+      <form id="quote-form" aria-describedby="quote-note">
+        <label for="company" data-bm="Nama syarikat">Company name</label>
+        <input id="company" name="company" autocomplete="organization" maxlength="100" required>
+        <div class="fields">
+          <div>
+            <label for="pallets" data-bm="Bilangan palet">Number of pallets</label>
+            <input id="pallets" name="pallets" type="number" min="1" step="1" inputmode="numeric" required>
+          </div>
+          <div>
+            <label for="fulfilment" data-bm="Cara terima pesanan">Fulfilment</label>
+            <select id="fulfilment" name="fulfilment">
+              <option value="pickup" data-bm="Ambil di Batu Caves">Batu Caves pickup</option>
+              <option value="delivery" data-bm="Minta penghantaran">Request delivery</option>
+            </select>
+          </div>
+        </div>
+        <div id="postcode-field" hidden>
+          <label for="postcode" data-bm="Poskod penghantaran">Delivery postcode</label>
+          <input id="postcode" name="postcode" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" disabled>
+        </div>
+        <button type="submit" class="action quote-submit" data-bm="Teruskan ke WhatsApp" hidden>Continue to WhatsApp</button>
+        <a class="action direct" id="direct-chat" href="https://wa.me/60162698278?text=Hi%20GM%20Power%20Solar%2C%20I%27d%20like%20a%20wholesale%20quote%20for%20LONGi%20Hi-MO%20X10%20650W%20panels." data-bm="Chat terus di WhatsApp">Chat directly on WhatsApp</a>
+        <p id="quote-note" data-bm="Semak mesej anda di WhatsApp sebelum hantar.">Review your message in WhatsApp before sending.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <span>GM Power Solar · Great Mind Enterprise Sdn. Bhd.</span>
+    <a href="https://gmpowerstation.com/" data-bm="Laman utama GM Power Station">GM Power Station main website</a>
+  </footer>
+</body>
+</html>
